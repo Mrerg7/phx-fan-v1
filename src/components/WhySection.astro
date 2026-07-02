@@ -1,0 +1,34 @@
+---
+import { getCollection } from 'astro:content';
+
+const pillars = (await getCollection('pillars')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<section id="why" class="max-w-screen-2xl mx-auto px-8 pt-16 pb-12">
+  <div class="max-w-3xl mx-auto text-center mb-12">
+    <div class="inline-block px-4 py-1 rounded-2xl bg-red-100 text-red-700 text-xs font-bold tracking-[1.5px] mb-4">
+      WHY PHX.FAN IS THE ULTIMATE SPORTS ASSET
+    </div>
+    <h2 class="section-header tracking-tighter">Short. Passionate.<br />Owns the Phoenix fan identity.</h2>
+    <p class="mt-4 text-xl text-slate-600">
+      PHX.Fan combines the most recognized local sports shorthand with a TLD built for fan communities. It is the
+      clearest, most ownable digital home for Southwest sports passion.
+    </p>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 max-w-7xl mx-auto">
+    {
+      pillars.map((pillar) => (
+        <div class="modern-card bg-white border border-slate-200 rounded-3xl p-7">
+          <div
+            class={`w-12 h-12 rounded-2xl bg-gradient-to-br ${pillar.data.gradient} flex items-center justify-center mb-6`}
+          >
+            <i class={`fa-solid ${pillar.data.icon} text-white text-3xl`} />
+          </div>
+          <h3 class="font-semibold text-xl tracking-tight mb-3">{pillar.data.title}</h3>
+          <p class="text-slate-600 leading-relaxed">{pillar.data.description}</p>
+        </div>
+      ))
+    }
+  </div>
+</section>

@@ -1,0 +1,129 @@
+---
+import '../styles/global.css';
+import { SITE, OG_IMAGE, ACQUISITION_MAILTO } from '../config/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ogImage?: string;
+  noindex?: boolean;
+}
+
+const {
+  title = SITE.title,
+  description = SITE.description,
+  ogImage = OG_IMAGE,
+  noindex = false,
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, SITE.url);
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
+      url: SITE.url,
+      name: SITE.name,
+      description,
+      inLanguage: 'en-US',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': `${SITE.url}/#webpage`,
+      url: SITE.url,
+      name: title,
+      description,
+      isPartOf: { '@id': `${SITE.url}/#website` },
+      datePublished: SITE.publishedDate,
+      dateModified: SITE.publishedDate,
+      inLanguage: 'en-US',
+      primaryImageOfPage: {
+        '@type': 'ImageObject',
+        url: OG_IMAGE,
+      },
+    },
+    {
+      '@type': 'Product',
+      '@id': `${SITE.url}/#product`,
+      name: 'phx.fan Premium Domain Name',
+      description:
+        'The definitive premium .fan domain for Phoenix sports fans and the Southwest sports community. Available for acquisition.',
+      url: SITE.url,
+      image: OG_IMAGE,
+      category: 'Premium Domain Name',
+      brand: {
+        '@type': 'Brand',
+        name: 'phx.fan',
+      },
+      offers: {
+        '@type': 'Offer',
+        url: ACQUISITION_MAILTO,
+        availability: 'https://schema.org/InStock',
+        seller: {
+          '@type': 'Organization',
+          name: SITE.name,
+          email: SITE.email,
+        },
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${SITE.url}/#organization`,
+      name: SITE.name,
+      url: SITE.url,
+      email: SITE.email,
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Phoenix',
+        addressRegion: 'AZ',
+        addressCountry: 'US',
+      },
+    },
+  ],
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta
+      name="keywords"
+      content="PHX.Fan, phx.fan for sale, Phoenix sports domain, Arizona sports fan domain, premium .fan domain, Phoenix fan hub, Southwest sports community"
+    />
+    <meta name="robots" content={noindex ? 'noindex' : 'index, follow, max-image-preview:large'} />
+    <link rel="canonical" href={canonicalURL} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:secure_url" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="PHX.Fan — Premium Phoenix Sports Domain" />
+    <meta property="og:locale" content={SITE.locale} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content="PHX.Fan — Premium Phoenix Sports Domain" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
