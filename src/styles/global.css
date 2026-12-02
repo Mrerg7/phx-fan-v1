@@ -35,10 +35,6 @@
     @apply bg-white/95 backdrop-blur-xl;
   }
 
-  .domain-hero {
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-  }
-
   .use-case-icon {
     @apply w-[52px] h-[52px] flex items-center justify-center rounded-full text-slate-900;
     background: linear-gradient(145deg, #fecaca, #dc2626);

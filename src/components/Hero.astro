@@ -4,13 +4,22 @@ import { ACQUISITION_MAILTO, cfImageUrl, CF_IMAGES } from '../config/site';
 const heroImage = cfImageUrl(CF_IMAGES.heroImageId);
 ---
 
-<header class="domain-hero text-white relative overflow-hidden">
+<header class="text-white relative overflow-hidden min-h-[520px] md:min-h-[580px]">
+  <img
+    src={heroImage}
+    alt=""
+    class="absolute inset-0 w-full h-full object-cover object-center"
+    fetchpriority="high"
+    decoding="async"
+  />
   <div
-    class="absolute inset-0 opacity-20"
-    style={`background-image: url('${heroImage}'); background-size: cover; background-position: center;`}
+    class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/55 to-slate-900/20"
     aria-hidden="true"
   ></div>
-  <div class="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-slate-950/95" aria-hidden="true"></div>
+  <div
+    class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-slate-950/30"
+    aria-hidden="true"
+  ></div>
 
   <div class="relative z-10 max-w-screen-2xl mx-auto px-8 pt-16 pb-20 md:pt-20 md:pb-24">
     <div class="max-w-4xl">
