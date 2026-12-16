@@ -1,70 +1,117 @@
 ---
-import { ACQUISITION_MAILTO, cfImageUrl, CF_IMAGES } from '../config/site';
-
-const heroImage = cfImageUrl(CF_IMAGES.heroImageId);
+import { SITE } from '../config/site';
 ---
 
-<header class="domain-hero text-white relative overflow-hidden">
-  <div
-    class="absolute inset-0 opacity-20"
-    style={`background-image: url('${heroImage}'); background-size: cover; background-position: center;`}
-    aria-hidden="true"
-  ></div>
-  <div class="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-slate-950/95" aria-hidden="true"></div>
+<section class="domain-hero relative overflow-hidden text-white">
+  <div class="relative z-10 mx-auto max-w-screen-2xl px-5 py-12 sm:px-8 md:py-16 lg:py-20">
+    <div class="grid items-center gap-10 lg:grid-cols-12">
+      <div class="lg:col-span-8">
+        <div class="mb-6 flex flex-wrap items-center gap-3">
+          <span class="inline-flex items-center gap-x-2 rounded-full border border-orange-400/40 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-orange-100">
+            <span class="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true"></span>
+            Domain Name For Sale
+          </span>
+          <span class="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-xs font-semibold tracking-wide text-slate-200">
+            {SITE.offerLine}
+          </span>
+        </div>
 
-  <div class="relative z-10 max-w-screen-2xl mx-auto px-8 pt-16 pb-20 md:pt-20 md:pb-24">
-    <div class="max-w-4xl">
-      <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 mb-8">
-        <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
-        <span class="text-xs font-semibold tracking-widest uppercase">Premium Sports &amp; Fan Domain &bull; Available Now</span>
+        <div class="mb-6 max-w-[360px]">
+          <img
+            src={SITE.logo}
+            alt="PHX.FAN domain emblem and wordmark"
+            width="360"
+            height="112"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            class="h-auto w-full"
+          />
+        </div>
+
+        <h1 class="font-display text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
+          phx.fan is for sale
+        </h1>
+
+        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-slate-200 sm:text-xl">
+          A short, seven-character geo + category domain built for Phoenix sports media, fan communities, supporter hubs, and Valley event brands. Domain-only sale — {SITE.offerLine.toLowerCase()}.
+        </p>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a
+            href={SITE.mailto}
+            class="conversion-cta inline-flex min-h-[52px] items-center justify-center gap-x-2.5 rounded-2xl bg-red-600 px-8 py-3.5 text-base font-semibold text-white hover:bg-red-500 active:bg-red-700 sm:text-lg"
+          >
+            <span>Submit an Offer</span>
+            <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+            </svg>
+          </a>
+
+          <a
+            href="#acquire"
+            class="inline-flex min-h-[52px] items-center justify-center rounded-2xl border border-white/30 px-7 py-3.5 text-base font-medium text-white transition-colors hover:bg-white/10"
+          >
+            How Transfer Works
+          </a>
+        </div>
+
+        <p class="mt-6 text-xs tracking-wide text-slate-300">
+          Illustrative concept preview &bull; Direct contact: <a href={SITE.mailto} class="underline decoration-orange-400 underline-offset-4 hover:text-white">{SITE.email}</a>
+        </p>
       </div>
 
-      <h1 class="text-6xl md:text-7xl font-display tracking-tighter leading-none mb-6">
-        PHX<span class="text-red-400">.</span>Fan
-      </h1>
-
-      <p class="max-w-2xl text-2xl md:text-3xl font-light text-white/90 tracking-tight mb-10 leading-tight">
-        The ultimate domain for <span class="font-medium text-white">Phoenix sports fans</span> — the heart of Southwest sports passion.
-      </p>
-
-      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <a
-          href={ACQUISITION_MAILTO}
-          class="conversion-cta group inline-flex items-center justify-center gap-x-3 px-9 py-4 text-lg font-semibold bg-red-600 hover:bg-red-500 active:bg-red-700 text-white rounded-3xl transition-all shadow-xl shadow-red-900/30"
-        >
-          <span>Secure This Domain</span>
-          <i class="fa-solid fa-arrow-right group-active:translate-x-0.5 transition-transform"></i>
-        </a>
-
-        <a
-          href="#facts"
-          class="inline-flex items-center justify-center gap-x-2 px-7 py-4 text-base font-medium border border-white/30 hover:bg-white/10 text-white rounded-3xl transition-all"
-        >
-          <span>Why Phoenix leads</span>
-        </a>
-      </div>
-
-      <div class="mt-10 text-white/70 text-xs font-medium tracking-wider">
-        SERIOUS INQUIRIES FROM SPORTS MEDIA, FAN PLATFORMS &amp; LOCAL BRANDS
+      <div class="lg:col-span-4">
+        <div class="rounded-3xl border border-white/15 bg-slate-950/70 p-6 backdrop-blur-sm sm:p-7">
+          <p class="text-xs font-bold uppercase tracking-widest text-orange-400">Acquisition Snapshot</p>
+          <dl class="mt-4 space-y-3.5 text-sm">
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <dt class="text-slate-300">Domain</dt>
+              <dd class="font-mono font-semibold text-white">phx.fan</dd>
+            </div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <dt class="text-slate-300">Availability</dt>
+              <dd class="font-semibold text-emerald-400">Available Now</dd>
+            </div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <dt class="text-slate-300">Offer Posture</dt>
+              <dd class="font-semibold text-white">{SITE.offerLine}</dd>
+            </div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <dt class="text-slate-300">Sale Scope</dt>
+              <dd class="font-semibold text-white">Domain-only sale</dd>
+            </div>
+            <div class="flex items-center justify-between">
+              <dt class="text-slate-300">Settlement</dt>
+              <dd class="text-right font-semibold text-white">Buyer &amp; seller chosen escrow</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </div>
   </div>
-</header>
+</section>
 
 <div class="border-b border-slate-200 bg-white">
-  <div class="max-w-screen-2xl mx-auto px-8 py-5">
-    <div class="flex flex-wrap justify-center md:justify-between items-center gap-x-8 gap-y-4 text-xs md:text-sm text-slate-500 font-medium">
+  <div class="mx-auto max-w-screen-2xl px-5 py-4 sm:px-8">
+    <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-medium text-slate-600 md:justify-between md:text-sm">
       <div class="flex items-center gap-x-2">
-        <i class="fa-solid fa-shield-halved text-emerald-500"></i>
-        <span>Secure escrow transactions recommended</span>
+        <svg class="h-4 w-4 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M10 1a4.5 4.5 0 00-4.5 4.5V9H5a2 2 0 00-2 2v6a2 2 0 002 2h10a2 2 0 002-2v-6a2 2 0 00-2-2h-.5V5.5A4.5 4.5 0 0010 1zm3 8V5.5a3 3 0 10-6 0V9h6z" clip-rule="evenodd" />
+        </svg>
+        <span>Transfer through an escrow provider chosen by buyer and seller</span>
       </div>
       <div class="flex items-center gap-x-2">
-        <i class="fa-solid fa-tachometer-alt text-emerald-500"></i>
-        <span>PHX = Instant recognition for Phoenix sports fans across the Southwest</span>
+        <svg class="h-4 w-4 text-orange-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path d="M11.983 1.907a.75.75 0 00-1.292-.657l-8.5 9.5A.75.75 0 002.75 12h6.572l-1.305 6.093a.75.75 0 001.292.657l8.5-9.5A.75.75 0 0017.25 8h-6.572l1.305-6.093z" />
+        </svg>
+        <span>3 letters before .fan &bull; No hyphens or numbers</span>
       </div>
       <div class="flex items-center gap-x-2">
-        <i class="fa-solid fa-chart-line text-emerald-500"></i>
-        <span>.fan TLD purpose-built for sports communities &amp; engagement</span>
+        <svg class="h-4 w-4 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+        </svg>
+        <span>{SITE.offerLine}</span>
       </div>
     </div>
   </div>

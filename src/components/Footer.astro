@@ -1,69 +1,56 @@
 ---
-import { ACQUISITION_MAILTO, SITE } from '../config/site';
+import { SITE } from '../config/site';
 ---
 
 <footer class="relative z-10 border-t border-slate-200 bg-white">
-  <div class="max-w-screen-2xl mx-auto px-8 py-16">
-    <!-- Sophisticated Domain Acquisition CTA -->
-    <div class="relative overflow-hidden rounded-3xl border border-red-200/60 bg-gradient-to-br from-slate-900 via-slate-950 to-red-950/40 p-8 sm:p-12 mb-12">
-      <div
-        class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-red-500/10 blur-3xl pointer-events-none"
-        aria-hidden="true"
-      ></div>
-      <div
-        class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-red-600/10 blur-3xl pointer-events-none"
-        aria-hidden="true"
-      ></div>
+  <div class="mx-auto max-w-screen-2xl px-5 py-14 sm:px-8">
+    <div class="mb-10 grid gap-8 rounded-3xl border border-slate-200 bg-slate-950 p-7 text-white sm:p-10 lg:grid-cols-[1.25fr_0.75fr] lg:items-center">
+      <div>
+        <p class="mb-3 text-xs font-extrabold uppercase tracking-[2.5px] text-orange-400">
+          Domain Available &bull; {SITE.offerLine}
+        </p>
+        <h2 class="mb-3 font-display text-2xl tracking-tight text-white sm:text-3xl">
+          phx.fan — Short Phoenix Fan Domain
+        </h2>
+        <p class="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
+          Offered as a domain-only sale. Transfer completes through an escrow provider chosen by buyer and seller.
+        </p>
+      </div>
 
-      <div class="relative z-10 grid lg:grid-cols-[1.2fr_0.8fr] gap-10 items-center">
-        <div>
-          <p class="text-xs uppercase tracking-[3px] text-red-400 font-extrabold mb-4">Domain Available for Acquisition</p>
-          <h2 class="font-display text-3xl sm:text-4xl tracking-tight text-white mb-4">
-            phx.fan — A Category-Defining Sports Fan Asset
-          </h2>
-          <p class="text-slate-400 max-w-xl leading-relaxed">
-            Positioned at the intersection of Phoenix sports identity, passionate fan culture, and the purpose-built .fan
-            TLD, this domain is a rare strategic asset. Serious buyers may inquire for pricing, transfer logistics, and
-            escrow options.
-          </p>
-        </div>
-
-        <div class="rounded-2xl p-6 sm:p-8 border border-white/10 bg-black/40 backdrop-blur-xl">
-          <p class="text-xs uppercase tracking-[2px] text-slate-500 font-semibold mb-2">Acquisition Contact</p>
-          <a
-            href={`mailto:${SITE.email}`}
-            class="block text-2xl sm:text-3xl font-display text-white hover:text-red-400 transition-colors break-all"
-          >
-            {SITE.email}
-          </a>
-          <a
-            href={ACQUISITION_MAILTO}
-            class="mt-6 inline-flex w-full items-center justify-center gap-x-3 px-6 py-4 bg-gradient-to-r from-red-600 to-red-700 text-white font-extrabold rounded-2xl hover:brightness-110 transition-all"
-          >
-            <span>Inquire About Acquisition</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <p class="mt-4 text-[11px] text-slate-500 text-center tracking-wide">
-            Confidential inquiries &bull; Response within 24 hours
-          </p>
-        </div>
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+        <p class="mb-1 text-xs font-semibold uppercase tracking-[2px] text-slate-400">Direct Contact</p>
+        <a
+          href={SITE.mailto}
+          class="block break-all font-display text-xl text-white transition-colors hover:text-orange-400 sm:text-2xl"
+        >
+          {SITE.email}
+        </a>
+        <a
+          href={SITE.mailto}
+          class="mt-5 inline-flex min-h-[48px] w-full items-center justify-center gap-x-2 rounded-2xl bg-red-600 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-red-500"
+        >
+          <span>Inquire About phx.fan</span>
+          <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+          </svg>
+        </a>
       </div>
     </div>
 
-    <!-- Disclaimer -->
-    <p class="text-xs text-slate-500 leading-relaxed max-w-4xl mb-10">
-      This website is for demonstration and informational purposes only. It does not constitute an offer of services,
-      a commitment to deploy, or a guarantee of outcomes. All statistics, projections, and references to specific
-      technologies are based on publicly available information as of {SITE.publishedDate} and are subject to change.
+    <p class="mb-8 max-w-4xl text-xs leading-relaxed text-slate-600">
+      {SITE.legalNotice}
     </p>
 
-    <!-- Bottom bar -->
-    <div class="pt-8 border-t border-slate-200 text-xs text-slate-500 flex flex-col md:flex-row gap-y-4 items-center justify-between">
-      <div>&copy; 2026 phx.fan. All rights reserved.</div>
-      <div class="flex items-center gap-x-5">
-        <span>Premium domain listing by owner</span>
-        <span class="hidden md:inline">&bull;</span>
-        <span>Escrow strongly recommended</span>
+    <div class="flex flex-col items-center justify-between gap-y-4 border-t border-slate-200 pt-6 text-xs text-slate-600 md:flex-row">
+      <div>{SITE.copyright}</div>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+        <a href="/legal/" class="underline-offset-4 hover:text-slate-950 hover:underline">
+          Legal &amp; Privacy Notice
+        </a>
+        <span aria-hidden="true">&bull;</span>
+        <a href={SITE.mailto} class="underline-offset-4 hover:text-slate-950 hover:underline">
+          {SITE.email}
+        </a>
       </div>
     </div>
   </div>

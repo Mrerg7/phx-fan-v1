@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" width="360" height="112" fill="none" role="img" aria-label="PHX.FAN logo">
+  <defs>
+    <linearGradient id="phxCrestBg" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="phxRing" x1="16" y1="16" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem badge -->
+  <rect x="8" y="8" width="96" height="96" rx="22" fill="#0F172A" stroke="url(#phxCrestBg)" stroke-width="3"/>
+  <!-- Stylized desert sun & stadium arc geometry -->
+  <path d="M24 72 C34 44, 78 44, 88 72" stroke="url(#phxCrestBg)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M33 72 C41 53, 71 53, 79 72" stroke="url(#phxRing)" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.85"/>
+  <circle cx="56" cy="40" r="10" fill="url(#phxCrestBg)"/>
+  <!-- Horizon base line & chevron -->
+  <line x1="22" y1="78" x2="90" y2="78" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round"/>
+  <path d="M40 86 H72" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Wordmark -->
+  <text x="122" y="64" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-1.5">PHX<tspan fill="#F97316">.</tspan><tspan fill="#F8FAFC">FAN</tspan></text>
+  <text x="124" y="88" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">PHOENIX FAN IDENTITY</text>
+</svg>

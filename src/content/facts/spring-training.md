@@ -1,6 +1,6 @@
 ---
-title: Spring Training Capital of the World
-description: The Phoenix metro hosts the Cactus League — 15 of 30 MLB teams conduct Spring Training here every year. This brings hundreds of thousands of fans, massive media coverage, and economic impact from February through March.
-icon: fa-baseball-ball
+title: Spring Baseball Traditions
+description: Each spring, warm desert weather draws visiting supporters, traveling fans, and seasonal sports coverage across the Phoenix metro for weeks of exhibition baseball and outdoor gatherings.
+icon: baseball
 order: 1
 ---

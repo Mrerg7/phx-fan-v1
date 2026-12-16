@@ -1,0 +1,22 @@
+{
+  "name": "phx.fan — Domain Name For Sale",
+  "short_name": "phx.fan",
+  "description": "Illustrative concept preview presenting the phx.fan domain name for sale. Serious offers considered.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

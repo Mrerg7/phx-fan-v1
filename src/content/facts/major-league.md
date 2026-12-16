@@ -1,6 +1,6 @@
 ---
-title: Multiple Major League Franchises
-description: Home to the Phoenix Suns (NBA), Arizona Diamondbacks (MLB), Arizona Cardinals (NFL), and Phoenix Mercury (WNBA). The metro also supports strong minor league and collegiate athletics, especially Arizona State Sun Devils in nearby Tempe.
-icon: fa-basketball-ball
+title: Four-Season Sports Culture
+description: Local fan energy spans professional basketball, football, baseball, women's sports, collegiate athletics, and neighborhood leagues throughout the calendar year.
+icon: trophy
 order: 2
 ---

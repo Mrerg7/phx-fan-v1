@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+
+const sections = [
+  {
+    heading: 'Illustrative Concept Preview',
+    body: `Everything on ${SITE.domain} is an illustrative concept preview presenting the domain name for sale. It is not an operating business, offers no services, and is unaffiliated with any team, league, venue, university, organization, brand, or person.`,
+  },
+  {
+    heading: 'No Affiliation or Endorsement',
+    body: `References to Phoenix sports culture, events, and supporter communities describe general illustrative uses for a domain name. ${SITE.domain} claims no affiliation with, endorsement by, or rights in any third-party trademark, team, league, or venue. Buyers are solely responsible for their own trademark clearance and branding.`,
+  },
+  {
+    heading: 'Domain-Only Sale & Transfer',
+    body: `Only the domain registration for ${SITE.domain} is offered, as a domain-only sale. ${SITE.offerLine}. Any agreed transfer closes through an escrow provider chosen by buyer and seller.`,
+  },
+  {
+    heading: 'Privacy',
+    body: `This static site uses no web forms, no advertising pixels, and no tracking cookies. Email sent voluntarily to ${SITE.email} is used solely to communicate regarding the domain name.`,
+  },
+];
+---
+
+<BaseLayout
+  title={`Legal Notice & Privacy | ${SITE.domain}`}
+  description={`Legal notice and privacy details for the ${SITE.domain} concept preview: not an operating business, unaffiliated domain-only sale. ${SITE.offerLine}.`}
+  canonicalURL={`${SITE.url}/legal/`}
+>
+  <section class="bg-white py-16 sm:py-20">
+    <div class="mx-auto max-w-3xl px-5 sm:px-8">
+      <p class="text-xs font-bold uppercase tracking-widest text-orange-600">Legal Notice</p>
+      <h1 class="mt-2 font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+        Legal &amp; Privacy Notice
+      </h1>
+      <p class="mt-3 text-sm text-slate-600">{SITE.domain} &bull; {SITE.offerLine}</p>
+
+      <div class="mt-10 space-y-8 leading-relaxed text-slate-700">
+        {sections.map((section) => (
+          <div>
+            <h2 class="text-xl font-bold text-slate-900">{section.heading}</h2>
+            <p class="mt-2">{section.body}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a
+          href={SITE.mailto}
+          class="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-red-600 px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-red-500"
+        >
+          Email About This Domain
+        </a>
+        <a
+          href="/"
+          class="inline-flex min-h-[48px] items-center justify-center rounded-2xl border border-slate-300 px-7 py-3 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-100"
+        >
+          Back to Home
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

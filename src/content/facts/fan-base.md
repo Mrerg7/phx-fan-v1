@@ -1,6 +1,6 @@
 ---
-title: Passionate & Growing Fan Base
-description: Phoenix fans are known for their loyalty and energy. Rapid population growth (metro now over 5 million) continues to expand the local fan base while the central location makes it easy for fans from across the Southwest to follow and attend games.
-icon: fa-users
+title: Engaged Regional Supporter Base
+description: Long-time Valley residents and newcomers from across the Southwest keep local watch parties, podcasts, newsletters, and supporter communities active every week of the year.
+icon: users
 order: 3
 ---

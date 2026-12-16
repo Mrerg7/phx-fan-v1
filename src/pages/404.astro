@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title={`Page Not Found | ${SITE.domain}`}
+  description={`The requested page could not be found on ${SITE.domain}. ${SITE.offerLine}.`}
+  canonicalURL={false}
+  noindex={true}
+>
+  <section class="flex min-h-[60vh] flex-col items-center justify-center bg-slate-950 px-5 py-20 text-center text-white">
+    <p class="text-xs font-bold uppercase tracking-widest text-orange-400">404</p>
+    <h1 class="mt-2 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">Page Not Found</h1>
+    <p class="mt-4 max-w-md text-base text-slate-300">
+      The page you requested does not exist. {SITE.domain} is offered as a domain-only sale — {SITE.offerLine.toLowerCase()}.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a
+        href="/"
+        class="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-red-600 px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-red-500"
+      >
+        Back to Home
+      </a>
+      <a
+        href={SITE.mailto}
+        class="inline-flex min-h-[48px] items-center justify-center rounded-2xl border border-white/30 px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+      >
+        Email Offer
+      </a>
+    </div>
+  </section>
+</BaseLayout>

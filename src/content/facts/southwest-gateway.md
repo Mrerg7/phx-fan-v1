@@ -1,6 +1,6 @@
 ---
-title: Southwest Sports Gateway
-description: Phoenix sits at the crossroads of the Southwest. Its central location, excellent airport connectivity (PHX), and growing population make it the natural hub for regional sports culture, fan travel, and media coverage across Arizona and neighboring states.
-icon: fa-globe
+title: Instant Southwest Shorthand
+description: PHX is the familiar three-letter code travelers and residents already associate with Phoenix, making the address effortless to say on podcasts, radio, signage, and social bios.
+icon: compass
 order: 5
 ---

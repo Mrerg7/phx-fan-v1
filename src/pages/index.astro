@@ -1,26 +1,24 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Nav from '../components/Nav.astro';
 import Hero from '../components/Hero.astro';
+import PulseBand from '../components/PulseBand.astro';
 import WhySection from '../components/WhySection.astro';
 import FactsSection from '../components/FactsSection.astro';
 import OpportunitySection from '../components/OpportunitySection.astro';
 import ValueSection from '../components/ValueSection.astro';
 import AcquireSection from '../components/AcquireSection.astro';
+import FAQSection from '../components/FAQSection.astro';
 import AcquisitionCTA from '../components/AcquisitionCTA.astro';
-import Footer from '../components/Footer.astro';
 ---
 
 <BaseLayout>
-  <Nav />
-  <main>
-    <Hero />
-    <WhySection />
-    <FactsSection />
-    <OpportunitySection />
-    <ValueSection />
-    <AcquireSection />
-    <AcquisitionCTA />
-    <Footer />
-  </main>
+  <Hero />
+  <PulseBand />
+  <WhySection />
+  <FactsSection />
+  <OpportunitySection />
+  <ValueSection />
+  <AcquireSection />
+  <FAQSection />
+  <AcquisitionCTA />
 </BaseLayout>
