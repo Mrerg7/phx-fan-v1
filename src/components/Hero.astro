@@ -4,8 +4,8 @@ import { SITE } from '../config/site';
 
 <section class="domain-hero relative overflow-hidden text-white">
   <div class="relative z-10 mx-auto max-w-screen-2xl px-5 py-12 sm:px-8 md:py-16 lg:py-20">
-    <div class="grid items-center gap-10 lg:grid-cols-12">
-      <div class="lg:col-span-8">
+    <div class="grid items-center gap-8 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-6">
+      <div class="order-2 lg:order-none lg:col-span-7 lg:row-span-2">
         <div class="mb-6 flex flex-wrap items-center gap-3">
           <span class="inline-flex items-center gap-x-2 rounded-full border border-orange-400/40 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-orange-100">
             <span class="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true"></span>
@@ -14,19 +14,6 @@ import { SITE } from '../config/site';
           <span class="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-xs font-semibold tracking-wide text-slate-200">
             {SITE.offerLine}
           </span>
-        </div>
-
-        <div class="mb-6 max-w-[380px]">
-          <img
-            src={SITE.logo}
-            alt="PHX.FAN domain emblem and wordmark"
-            width="400"
-            height="112"
-            loading="eager"
-            fetchpriority="high"
-            decoding="async"
-            class="h-auto w-full"
-          />
         </div>
 
         <h1 class="font-display text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
@@ -61,8 +48,28 @@ import { SITE } from '../config/site';
         </p>
       </div>
 
-      <div class="lg:col-span-4">
-        <div class="rounded-3xl border border-white/15 bg-slate-950/70 p-6 backdrop-blur-sm sm:p-7">
+      <div class="order-1 flex justify-center lg:order-none lg:col-span-5 lg:col-start-8 lg:row-start-1">
+        <picture class="block w-full max-w-[640px]">
+          <source
+            type="image/webp"
+            srcset="/phxfan-hero-800.webp 800w, /phxfan-hero-1200.webp 1200w, /phxfan-hero-1600.webp 1600w"
+            sizes="(min-width: 1024px) 42vw, 92vw"
+          />
+          <img
+            src="/phxfan-hero-1200.webp"
+            alt="PHX.FAN phoenix emblem with copper wings, flames, and shield wordmark"
+            width="1600"
+            height="900"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            class="phxfan-hero-art h-auto w-full"
+          />
+        </picture>
+      </div>
+
+      <div class="order-3 lg:order-none lg:col-span-5 lg:col-start-8 lg:row-start-2">
+        <div class="w-full rounded-3xl border border-white/15 bg-slate-950/70 p-6 backdrop-blur-sm sm:p-7">
           <p class="text-xs font-bold uppercase tracking-widest text-orange-400">Acquisition Snapshot</p>
           <dl class="mt-4 space-y-3.5 text-sm">
             <div class="flex items-center justify-between border-b border-white/10 pb-3">
